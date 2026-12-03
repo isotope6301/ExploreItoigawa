@@ -1,5 +1,7 @@
 # ExploreItoigawa の引き継ぎ
 
+[糸魚川探訪全集](docs/糸魚川探訪全集/README.md) に、Unityの画面・AR・クイズ・日英データの仕様と索引をまとめています。
+
 [GitHub Copilot Chat](https://github.com/copilot) を開き、このリポジトリを添付して質問してください。
 
 - 「このプロジェクトの構成を教えて。どの資料から読めばいい？」
