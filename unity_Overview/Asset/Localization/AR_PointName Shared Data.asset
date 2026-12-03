@@ -1,0 +1,284 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: AR_PointName Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: AR_PointName
+  m_TableCollectionNameGuidString: 00e1f1c3a69bf7a47991e9c9d24fab64
+  m_Entries:
+  - m_Id: 12908235280384
+    m_Key: JadeGorgeWarning
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5038879514513408
+    m_Key: LimestoneWindow
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7555833849135104
+    m_Key: Campground
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7556225257390080
+    m_Key: RestHouse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7556601872334848
+    m_Key: KotakiMarugotoMuseum
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7560893052174336
+    m_Key: KotakiCoalMineSite
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7629778614960128
+    m_Key: Mt.Myojo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7630144886751232
+    m_Key: MountainTrail
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7630760228896768
+    m_Key: KotakiRiver
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7637931754733568
+    m_Key: Takanami-no-IkePond
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7638493183295488
+    m_Key: JadeGorge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7647580352106496
+    m_Key: Tottoko-Iwa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7647840797413376
+    m_Key: CrabMarketAlley
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7648045139709952
+    m_Key: NextScene
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7648483226374144
+    m_Key: PreviousScene
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7648905844445184
+    m_Key: MonumentSquare
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7651831535063040
+    m_Key: MarineDreamNou
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7654069984776192
+    m_Key: Shore
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7658728426262528
+    m_Key: new
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7661758160785408
+    m_Key: Benten-IwaRock
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7663548965015552
+    m_Key: Signboard
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7666466430603264
+    m_Key: 10minsAhead
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18252818293411840
+    m_Key: Lover'sLighthouseMonument
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18254938895765504
+    m_Key: AkebonoBridge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18256758980431872
+    m_Key: TakeALookHereToo!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18259321150722048
+    m_Key: HakusanShrine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29709712765702144
+    m_Key: Hakusan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29710025971159040
+    m_Key: Oyama
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29710495703846912
+    m_Key: Itoigawa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29711732323078144
+    m_Key: oyashirazu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29711990323105792
+    m_Key: TipOfNotoPeninsula
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29712960494981120
+    m_Key: RockyArea
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29725332194414592
+    m_Key: What'sHere?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29727330084016128
+    m_Key: Lighthouse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29729267353341952
+    m_Key: ShrineGround
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29736834427211776
+    m_Key: Tunnel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29738341633576960
+    m_Key: frontShrine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29740551285198848
+    m_Key: back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29741085878603776
+    m_Key: TheDivineBody
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29744104783433728
+    m_Key: InTheTunnel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29745291553361920
+    m_Key: Memorial Stone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32096909549060096
+    m_Key: MtJoyama
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32098261322907648
+    m_Key: MtKorenge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32098869383741440
+    m_Key: NechiStation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32099329238843392
+    m_Key: NechiRiver
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32100175146074112
+    m_Key: 350mToTheFault
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32104680004730880
+    m_Key: RadiolarianFossils
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32107939666804736
+    m_Key: FossilsOfRadiolaria
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32235189720010752
+    m_Key: ISTL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32237694340255744
+    m_Key: NewGeology
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32242140965195776
+    m_Key: ISTL_is_shifted
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32242924335353856
+    m_Key: NorthAmericanPlate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32243360278728704
+    m_Key: Eurasian Plate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32261305872633856
+    m_Key: MiddleOfColumnarJoint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32261676489723904
+    m_Key: RockShed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32272301584502784
+    m_Key: PillowLava
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32273355852173312
+    m_Key: MtKomagatake
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32273799433375744
+    m_Key: MtAmakazari
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32284139252568064
+    m_Key: ToTheSky
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32288815079444480
+    m_Key: UP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 32290662636802048
+    m_Key: DOWN
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39856088342286336
+    m_Key: TrailEntrance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39895617019269120
+    m_Key: Parking
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39898920356630528
+    m_Key: New Entry
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 4145319573420507207
+  references:
+    version: 2
+    RefIds:
+    - rid: 4145319573420507207
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1783573355695

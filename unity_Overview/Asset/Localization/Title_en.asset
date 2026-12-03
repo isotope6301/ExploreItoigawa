@@ -1,0 +1,200 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Title_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 168e79dba5fa0e74484abf31b4851822, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 168812826624
+    m_Localized: Quiz List
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9215582621696
+    m_Localized: Explanation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10507470196736
+    m_Localized: Scan QR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10818339426304
+    m_Localized: Welcome to Itoigawa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22223662829568
+    m_Localized: "\u8A00\u8A9E"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22701003984896
+    m_Localized: How to use
+    m_Metadata:
+      m_Items: []
+  - m_Id: 42123898867712
+    m_Localized: YES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 42401087836160
+    m_Localized: NO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 42529752305664
+    m_Localized: Do you want to\nclose the app?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000001
+    m_Localized: How to use
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000004
+    m_Localized: Explanation mode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000006
+    m_Localized: Geopark Quiz
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000009
+    m_Localized: Back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000010
+    m_Localized: Next
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000011
+    m_Localized: Done
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000012
+    m_Localized: Introduction
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000013
+    m_Localized: Camera mode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000014
+    m_Localized: 'Welcome to Explore Itoigawa!
+
+
+      This app is for exploring
+      Itoigawa City.
+
+      <color=#AC1E24>It is designed for use on site.</color>'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000015
+    m_Localized: 'The app covers four areas.
+
+
+      To open the on-site content,
+      scan the QR code posted in each area.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000016
+    m_Localized: "You\u2019ll need your camera to scan the QR codes.\n\nUse Camera
+      mode in this app to scan them."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000017
+    m_Localized: 'After scanning the QR code, the AR view opens.
+
+
+      Stay aware
+      of your surroundings while using it.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000018
+    m_Localized: 'In Camera mode, scan the QR code at the site.
+
+
+      Tap QR Location
+      and select an area to see where the code is posted.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000019
+    m_Localized: 'Scanning the QR code opens the AR view for your location.
+
+
+      You
+      can find explanations for points of interest in the AR view.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000020
+    m_Localized: 'The light bulb marks a quiz and the magnifying glass marks an explanation.
+
+
+      Tap
+      either icon to open it.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000021
+    m_Localized: You can revisit the quizzes you answered in Camera mode from Geopark
+      Quiz.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000022
+    m_Localized: 'Explanation mode introduces four areas of Itoigawa City.
+
+
+      Tap
+      an area that interests you.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000023
+    m_Localized: 'You can read more about the area you selected.
+
+
+      On longer
+      pages, swipe up to see the content farther down.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000024
+    m_Localized: In Geopark Quiz, you can try the quizzes you found in Camera mode
+      again.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000025
+    m_Localized: 'The quiz list includes questions from all four areas.
+
+
+      Tap
+      a title to try that quiz.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000026
+    m_Localized: 'The results screen shows the correct answer and its explanation
+      after each attempt.
+
+
+      The list shows your latest result for each quiz.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000027
+    m_Localized: 'Visit all four areas and try to answer every quiz correctly.
+
+
+      Answer
+      them all correctly to unlock a reward.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63415610558074880
+    m_Localized: Explore-Itoigawa
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

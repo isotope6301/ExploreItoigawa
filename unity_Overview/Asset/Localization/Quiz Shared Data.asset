@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Quiz Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: Quiz
+  m_TableCollectionNameGuidString: 8bb6468cfebb64a4eaa9548ff77913d0
+  m_Entries:
+  - m_Id: 56015409152
+    m_Key: fossamagnaPark
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1644301864960
+    m_Key: BentenIwa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2103573958656
+    m_Key: JadeGorge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2550388969472
+    m_Key: Oyashirazu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2781612560384
+    m_Key: "\u5168\u30AF\u30A4\u30BA\u6B63\u89E3\u3067\u958B\u653E\uFF01"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 501001
+    m_Key: CorrectAnswer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 501002
+    m_Key: CloseResult
+    m_Metadata:
+      m_Items: []
+  - m_Id: 501003
+    m_Key: WatchReward
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 7567708235352506467
+  references:
+    version: 2
+    RefIds:
+    - rid: 7567708235352506467
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1793020520512

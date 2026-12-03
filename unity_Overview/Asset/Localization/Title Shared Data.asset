@@ -1,0 +1,156 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Title Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: Title
+  m_TableCollectionNameGuidString: 168e79dba5fa0e74484abf31b4851822
+  m_Entries:
+  - m_Id: 168812826624
+    m_Key: QuizList
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9215582621696
+    m_Key: Explanation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10507470196736
+    m_Key: QR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10818339426304
+    m_Key: WelcomeToItoigawa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22223662829568
+    m_Key: lang
+    m_Metadata:
+      m_Items: []
+  - m_Id: 22701003984896
+    m_Key: HowToUse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 42123898867712
+    m_Key: Yes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 42401087836160
+    m_Key: No
+    m_Metadata:
+      m_Items: []
+  - m_Id: 42529752305664
+    m_Key: CloseAppMes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000001
+    m_Key: TourTitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000004
+    m_Key: TourPlacesTitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000006
+    m_Key: TourQuizTitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000009
+    m_Key: TourBack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000010
+    m_Key: TourNext
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000011
+    m_Key: TourDone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000012
+    m_Key: TourIntroTitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000013
+    m_Key: TourCameraTitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000014
+    m_Key: TourIntro1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000015
+    m_Key: TourIntro2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000016
+    m_Key: TourIntro3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000017
+    m_Key: TourIntro4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000018
+    m_Key: TourCamera1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000019
+    m_Key: TourCamera2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000020
+    m_Key: TourCamera3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000021
+    m_Key: TourCamera4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000022
+    m_Key: TourPlaces1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000023
+    m_Key: TourPlaces2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000024
+    m_Key: TourQuiz1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000025
+    m_Key: TourQuiz2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000026
+    m_Key: TourQuiz3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7300000000000027
+    m_Key: TourQuiz4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63415610558074880
+    m_Key: AppDisplayName
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 3013155632687874288
+  references:
+    version: 2
+    RefIds:
+    - rid: 3013155632687874288
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1780553731383
