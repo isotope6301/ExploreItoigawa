@@ -1,0 +1,157 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f7823401b6f4ef9b2e3e020ef445b91, type: 3}
+  m_Name: ARSphereDatabase
+  m_EditorClassIdentifier: 
+  entries:
+  - placeName: "\u3088\u3046\u3053\u305D\uFF0800\uFF09"
+    num: 0
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: 5fb7ad28d9fdfb14b82d74bb6a58d2a8, type: 3}
+  - placeName: "\u30B8\u30AA\u4E38\uFF0801\uFF09"
+    num: 1
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: 96d43b8cb5335954d875cf73df10a5c1, type: 3}
+  - placeName: "\u5927\u7CF8\u7DDA\uFF0802\uFF09"
+    num: 2
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: 60f1828162b961e448b902a05c39434f, type: 3}
+  - placeName: "\u653E\u6563\u866B\uFF0803\uFF09"
+    num: 3
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: 59d98a5d13fe6b840b639ce634135c32, type: 3}
+  - placeName: "\u5C71\u3005\uFF0804\uFF09"
+    num: 4
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: 140f96e5a4a78bd409a7fb0f37903b8e, type: 3}
+  - placeName: "\u5D16\uFF0805\uFF09"
+    num: 5
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: 1576c92cfd28d564b8e54a5a25ef47f7, type: 3}
+  - placeName: "\u7CF8\u9759\u7DDA\uFF0806\uFF09"
+    num: 6
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: 513dad3751af4944982b211b57a57e12, type: 3}
+  - placeName: "\u5883\u754C\uFF0807\uFF09"
+    num: 7
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: 0940fa996cee5344e899637c736babe6, type: 3}
+  - placeName: "\u65AD\u5C64\uFF0808\uFF09"
+    num: 8
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: 6ec9e43593c7a6d42914f8e0317bc17f, type: 3}
+  - placeName: "\u6839\u5730\u57CE\uFF0809\uFF09"
+    num: 9
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: 0a41647a66e222c41bdbb6cece17df66, type: 3}
+  - placeName: "\u6795\u72B6\u6EB6\u5CA9\uFF0810\uFF09"
+    num: 10
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: 56fb9b91a57b47b429ca0e9bd1c355af, type: 3}
+  - placeName: "\u30E1\u30CE\u30A6\uFF0811\uFF09"
+    num: 11
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: c5ba46ad1e840864db076cce4a158653, type: 3}
+  - placeName: "\u30D5\u30A9\u30C3\u30B5\u30DE\u30B0\u30CA\uFF0812\uFF09"
+    num: 12
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: b82be400acecbe84d9fdfdd60bf3e399, type: 3}
+  - placeName: "\u6795\u72B6\u6EB6\u5CA9\uFF0813\uFF09"
+    num: 13
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: a23db18fa5bde9e42b11ba904fe1d561, type: 3}
+  - placeName: "\u30C1\u30E5\u30FC\u30C8\u30EA\u30A2\u30EB\uFF0814\uFF09"
+    num: 14
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: faffcc09661e2f34ab92989fcd91c4d0, type: 3}
+  - placeName: "\u9152\u5C4B\u7537\u5C71\uFF0815\uFF09"
+    num: 15
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: afa652891d2103e40988ff2bc4b5750d, type: 3}
+    - {fileID: 7111499940552663458, guid: 0e0878b7d1d988648827985eafa8bbb5, type: 3}
+    - {fileID: 7111499940552663458, guid: 3a6573ac8310dbc45a23a1cfd0649aee, type: 3}
+    - {fileID: 7111499940552663458, guid: f4c92de6d9143e0449ce472b99fb75d3, type: 3}
+    - {fileID: 7111499940552663458, guid: 7898b0d2bb5826e48b4552456a97a385, type: 3}
+    - {fileID: 7111499940552663458, guid: 5326b9833fcd3db4c85891fb66a75704, type: 3}
+    - {fileID: 7111499940552663458, guid: 1eba5999466f372459df5c603c7a6af1, type: 3}
+  - placeName: "\u7B52\u77F3\u99C5\uFF08\u672A\u5B9F\u88C5\uFF09"
+    num: 16
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: cf89c32eb9686fc409c78998ed44b3e4, type: 3}
+  - placeName: "\u660E\u661F\u5C71\uFF0821\uFF09"
+    num: 21
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: 4f2fdac548091f94a90b639fb6ebab5b, type: 3}
+  - placeName: "\u30D2\u30B9\u30A4\u5CE1\uFF0822\uFF09"
+    num: 22
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: 914bb06d960e98843a859fd79029f652, type: 3}
+    - {fileID: 7111499940552663458, guid: f5d8749af4df2704584e3ceb0f8b2db6, type: 3}
+    - {fileID: 7111499940552663458, guid: 4e25159d42117c64ba17386e44d59ed4, type: 3}
+    - {fileID: 7111499940552663458, guid: 6338fa3f669c67640a2698f51a147b6d, type: 3}
+    - {fileID: 7111499940552663458, guid: 35408f94edb538b4bab1ff89a577986d, type: 3}
+  - placeName: "\u9AD8\u6D6A\u306E\u6C60\uFF0823\uFF09"
+    num: 23
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: 704587d9196b0274d8d28c62402be927, type: 3}
+  - placeName: "\u898B\u6674\u53F0\uFF0824\uFF09"
+    num: 24
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: 5ab3177b3ac63ac47af273204ab04a98, type: 3}
+  - placeName: "\uFF8F\uFF98\uFF9D\uFF84\uFF9E\uFF98\uFF70\uFF91\uFF0825\uFF09"
+    num: 25
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: d8ba3eb1bb2da4c468d6b5a7cc389003, type: 3}
+    - {fileID: 7111499940552663458, guid: 6fd0ee211eb91914bbc97bc93b68dce2, type: 3}
+    - {fileID: 7111499940552663458, guid: 86ea11816ea222b48bcc1ae549a5f803, type: 3}
+    - {fileID: 7111499940552663458, guid: eda288b15bf1e7b4899ae1b70b5b6ef4, type: 3}
+  - placeName: "\u80FD\u751F\u6F01\u6E2F\uFF0826\uFF09"
+    num: 26
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: 7f5418b91393f8d42ab0cc59843eda19, type: 3}
+    - {fileID: 7111499940552663458, guid: d420b09a45d5c254ea499cf204b4d869, type: 3}
+    - {fileID: 7111499940552663458, guid: 09e7e767e2f3117449860a5a240dbc54, type: 3}
+  - placeName: "\u5F01\u5929\u5CA9\uFF0827\uFF09"
+    num: 27
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: 37439d7320b2c864c80b399b1d212bf0, type: 3}
+    - {fileID: 7111499940552663458, guid: 7f547cdf19396fe408e80efe5d2064d6, type: 3}
+    - {fileID: 7111499940552663458, guid: 2d548c80a98c68f4e974e25a63919269, type: 3}
+  - placeName: "\u767D\u5C71\u795E\u793E\uFF0828\uFF09"
+    num: 28
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: b1fb28ed6f3ff184e9517229ea5c4b82, type: 3}
+    - {fileID: 7111499940552663458, guid: 5347d783d35af2443a7c493893f22092, type: 3}
+    - {fileID: 7111499940552663458, guid: bfd0de3503167b0488cd2f2b40908b6d, type: 3}
+    - {fileID: 7111499940552663458, guid: 5da3596a8bb95174fa46989429fd4a87, type: 3}
+    - {fileID: 7111499940552663458, guid: 23031b381dae12d4ebc9433a277edd33, type: 3}
+    - {fileID: 7111499940552663458, guid: 26d9faac8c7158f4496d55d42a17023b, type: 3}
+  - placeName: "\u89AA\u4E0D\u77E5\u99D0\u8ECA\u5834\uFF0829\uFF09"
+    num: 29
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: 8f833c458b5d55647b3486baec3cdf33, type: 3}
+    - {fileID: 7111499940552663458, guid: 91b4c35af66bc594f81178dcf9e3eb26, type: 3}
+    - {fileID: 7111499940552663458, guid: 8f9b95c708c3c3b4bba46a4a7ff0275a, type: 3}
+  - placeName: "\u89AA\u4E0D\u77E5\u6771\u5C4B\uFF0830\uFF09"
+    num: 30
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: 31b9dba78a5674a4985342514bf3f028, type: 3}
+    - {fileID: 7111499940552663458, guid: bfa9f6166a400e24fbac733148868b68, type: 3}
+  - placeName: "\u89AA\u4E0D\u77E5\u300C\u5982\u77E2\u5982\u7825\u300D\uFF0831\uFF09"
+    num: 31
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: be54e158689527247b4b97819c408231, type: 3}
+  - placeName: "\u89AA\u4E0D\u77E5\u30C8\u30F3\u30CD\u30EB\uFF0832\uFF09"
+    num: 32
+    sphereObj:
+    - {fileID: 7111499940552663458, guid: 1197f23fcfd01b448a26ff1da26ea275, type: 3}
+    - {fileID: 7111499940552663458, guid: 13c7539d4f9828543bb6b16276e0b19d, type: 3}
